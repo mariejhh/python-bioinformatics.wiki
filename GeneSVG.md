@@ -8,7 +8,7 @@ This [script](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/
 The input file is a table containing a list of the genes to be represented, and the name of the organism.
 An [example input file](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/GeneSVG/aliivibrio.cds) can be:
 
-    Aliivibrio salmonicida LFI1238
+    A. salmonicida LFI1238
     257294;258475;hemY;reverse
     258472;259686;hemX;reverse
     259699;260445;hemD;reverse
@@ -20,3 +20,5 @@ The output file will have the same name as the input file, with ".svg" as an ext
 ![aliivibrio.png](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/GeneSVG/aliivibrio.png)
 
 You can then edit it in your favorite program (here i just exported the .svg as a png image from [Inkscape](https://inkscape.org/en/)).
+
+Note: the genome of _Aliivibrio salmonicida_ used in this wiki is available [here](https://www.ncbi.nlm.nih.gov/nuccore/FM178379.1).
