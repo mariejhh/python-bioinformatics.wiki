@@ -1,15 +1,19 @@
 GeneSVG is a collection of scripts that generate graphical representations of gene clusters in vector graphics.
 For the time being only the cds2svg.py script is functionnal.
 # cds2svg.py
-This script creates a graphical output of a gene cluster in vector graphics.
-`python cds2svg.py filename`
+This script creates a graphical output of a gene cluster in vector graphics. It is launched from the command line, in the directory where your inputfile is.
+
+    python cds2svg.py filename
+
 The input file is a table containing a list of the genes to be represented, and the name of the organism.
 An example input file can be:
-`Aliivibrio salmonicida LFI1238`
-`257294;258475;hemY;reverse`
-`258472;259686;hemX;reverse`
-`259699;260445;hemD;reverse`
-`260447;261382;hemC;reverse`
-`261640;264150;cya`
-`264252;266456;uvrD"`
+
+    Aliivibrio salmonicida LFI1238
+    257294;258475;hemY;reverse
+    258472;259686;hemX;reverse
+    259699;260445;hemD;reverse
+    260447;261382;hemC;reverse
+    261640;264150;cya
+    264252;266456;uvrD
+
 The output file will have the same name as the input file, with ".svg" as an extension.
