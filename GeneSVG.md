@@ -19,4 +19,4 @@ An [example input file](https://github.com/MarieJoseeHH/python-bioinformatics/bl
 The output file will have the same name as the input file, with ".svg" as an extension. Using the file above as input, it will look like this:
 ![aliivibrio.png](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/GeneSVG/aliivibrio.png)
 
-You can then edit it in your favorite program (here i just exported the .svg as a png image from [Inkscape](https://inkscape.org/en/).
+You can then edit it in your favorite program (here i just exported the .svg as a png image from [Inkscape](https://inkscape.org/en/)).
