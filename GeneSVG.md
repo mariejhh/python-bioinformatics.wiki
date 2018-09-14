@@ -1,12 +1,12 @@
-GeneSVG is a collection of scripts that generate graphical representations of gene clusters in vector graphics.
+[GeneSVG](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/GeneSVG) is a collection of scripts that generate graphical representations of gene clusters in vector graphics.
 For the time being only the [cds2svg.py](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/GeneSVG/cds2svg.py) script is functionnal.
 # cds2svg.py
-This [script](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/GeneSVG/cds2svg.py) creates a graphical output of a gene cluster in vector graphics. It is launched from the command line, in the directory where your inputfile is.
+This [script](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/GeneSVG/cds2svg.py) creates a graphical output of a gene cluster in vector graphics. It is launched from the command line, in the directory where your input file is.
 
     python cds2svg.py filename
 
 The input file is a table containing a list of the genes to be represented, and the name of the organism.
-An example input file can be:
+An [example input file](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/GeneSVG/aliivibrio.cds) can be:
 
     Aliivibrio salmonicida LFI1238
     257294;258475;hemY;reverse
@@ -16,4 +16,5 @@ An example input file can be:
     261640;264150;cya
     264252;266456;uvrD
 
-The output file will have the same name as the input file, with ".svg" as an extension.
+The output file will have the same name as the input file, with ".svg" as an extension. Using the file above as input, it will look like this:
+![aliivibrio.png](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/GeneSVG/aliivibrio.png)
