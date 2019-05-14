@@ -1,11 +1,11 @@
 [GeneSVG](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/GeneSVG) is a collection of scripts that generate graphical representations of gene clusters in vector graphics.
 For the time being only the [cds2svg.py](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/GeneSVG/cds2svg.py) script is functionnal.
 # cds2svg.py
-This [script](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/GeneSVG/cds2svg.py) creates a graphical output of a gene cluster in vector graphics. It is launched from the command line, in the directory where your input file is (if you have problems with this, take a look [here](https://opentechschool.github.io/python-beginners/en/getting_started.html)).
+This [script](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/GeneSVG/cds2svg.py) creates a graphical output of a gene cluster in vector graphics. It is launched from the command line, in the directory where your input file is (if you have problems with this, take a look [here](https://opentechschool.github.io/python-beginners/en/getting_started.html), in the "Running python files" section).
 
-    python cds2svg.py filename
+    python cds2svg.py filename.cds
 
-The input file is a table containing a list of the genes to be represented, and the name of the organism.
+The input file is a table containing a list of the genes to be represented, and the name of the organism. The list elements are separated by semicolons (;), and represent the start position, stop position, name and strand orientation. The positions serve to evaluate the length of coding sequences (in base pairs) as well as the distance between them. I have assigned the ".cds" filetype for clarity.
 An [example input file](https://github.com/MarieJoseeHH/python-bioinformatics/blob/master/GeneSVG/aliivibrio.cds) can be:
 
     A. salmonicida LFI1238
